@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.3",
+  "Category": "Games",
+  "Description": "Dangri card-conquest prototype (Blueprint project)",
+  "Modules": [],
+  "Plugins": [
+    { "Name": "PythonScriptPlugin", "Enabled": true },
+    { "Name": "EditorScriptingUtilities", "Enabled": true },
+    { "Name": "EditorUtilityWidgets", "Enabled": true }
+  ],
+  "TargetPlatforms": ["Windows", "Mac"]
+}
